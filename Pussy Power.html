@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pussy Power</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0d0d0f;
+      --card: #18181b;
+      --accent: #e0b84c;
+      --text: #f2f2f2;
+      --muted: #a3a3a3;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Montserrat", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    header {
+      background-color: #111;
+      padding: 1rem 2rem;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-weight: 800;
+      font-size: 2rem;
+      color: var(--accent);
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: var(--muted);
+      margin-top: 0.3rem;
+      font-size: 0.95rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .member {
+      display: flex;
+      align-items: center;
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1.2rem;
+      margin-bottom: 1.5rem;
+      transition: transform 0.2s ease;
+    }
+
+    .member:hover {
+      transform: translateY(-4px);
+    }
+
+    .member img {
+      width: 160px;
+      height: 160px;
+      border-radius: 12px;
+      object-fit: cover;
+      margin-right: 1.5rem;
+      border: 2px solid var(--accent);
+    }
+
+    .member h2 {
+      margin: 0;
+      font-size: 1.4rem;
+      color: var(--accent);
+    }
+
+    .member p {
+      margin-top: 0.5rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    @media (max-width: 700px) {
+      .member {
+        flex-direction: column;
+        text-align: center;
+      }
+      .member img {
+        margin: 0 0 1rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pussy Power</h1>
+    <p>The Boys from Johannesburg and conquerors of Pretoria — Strong, Loyal, Unstoppable</p>
+  </header>
+
+  <main class="container">
+    <h2 style="color: var(--accent); text-align:center; margin-bottom: 2rem;">Meet the Boys</h2>
+
+    <!-- Christian Barnard -->
+    <div class="member">
+      <img src="member1.jpg" alt="Member 1">
+      <div>
+        <h2>Christian Barnard</h2>
+        <p>Description </p>
+      </div>
+    </div>
+
+    <!-- Jason Coppin -->
+    <div class="member">
+      <img src="member2.jpg" alt="Member 2">
+      <div>
+        <h2>Jason Coppin</h2>
+        <p> Description </p>
+      </div>
+    </div>
+
+    <!-- Allesandro Amiras -->
+    <div class="member">
+      <img src="member3.jpg" alt="Member 3">
+      <div>
+        <h2>Allesandro Amiras</h2>
+        <p>Description </p>
+      </div>
+    </div>
+
+    <!-- Kyle Witthaus -->
+    <div class="member">
+      <img src="member4.jpg" alt="Member 4">
+      <div>
+        <h2>Kyle Witthaus</h2>
+        <p>Description </p>
+      </div>
+    </div>
+
+    <!-- Shayden Peters -->
+    <div class="member">
+      <img src="member5.jpg" alt="Member 5">
+      <div>
+        <h2>Shayden Peters</h2>
+        <p> Description</p>
+      </div>
+    </div>
+
+    <!-- Roy van Vuuren -->
+    <div class="member">
+      <img src="member6.jpg" alt="Member 6">
+      <div>
+        <h2>Roy van Vuuren</h2>
+        <p> Description</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Pussy Power | Made by the boys for the boys</p>
+  </footer>
+
+</body>
+</html>
